@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4920407686954589574}
   - component: {fileID: 6036953498380538036}
   - component: {fileID: 4479153707689535358}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Joint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -124,7 +124,7 @@ GameObject:
   - component: {fileID: 4216805139565890615}
   - component: {fileID: 1746843149162316438}
   - component: {fileID: 6520429502556924697}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Surface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -236,7 +236,7 @@ GameObject:
   - component: {fileID: 8611351934892274640}
   - component: {fileID: 7492481453246251410}
   - component: {fileID: 2945036651125573379}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 5464405823890765307}
   - component: {fileID: 888416224825447475}
   - component: {fileID: 1521758089951316958}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Base
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -461,7 +461,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8915869478419904328}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Item Inspection Station
   m_TagString: Untagged
   m_Icon: {fileID: 0}
