@@ -58,9 +58,9 @@ Material:
     - _Outline_Thickness: 0.02
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Range: 1
-    - _Sine_Value: 1.21
-    - _hasOutline: 0
+    - _Range: 0.2
+    - _Sine_Value: 0.1
+    - _hasOutline: 1
     m_Colors:
     - _Fill_Color: {r: 2436.8022, g: 2436.8022, b: 2436.8022, a: 1}
     - _Outline_Color: {r: 10.542159, g: 25.68894, b: 23.216948, a: 1}

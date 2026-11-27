@@ -35,11 +35,11 @@ AnimatorStateMachine:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Interact
+  m_Name: Pick Up Item Layer
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: 3233474914218137684}
-    m_Position: {x: 20, y: 270, z: 0}
+    m_Position: {x: 20, y: 290, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1131426983836765458}
     m_Position: {x: 20, y: 170, z: 0}
@@ -111,7 +111,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: CanInteract
+    m_ConditionEvent: Pick Up
     m_EventTreshold: 0
   - m_ConditionMode: 1
     m_ConditionEvent: IsInteracting
@@ -190,6 +190,12 @@ AnimatorController:
     m_DefaultInt: 0
     m_DefaultBool: 0
     m_Controller: {fileID: 9100000}
+  - m_Name: Pick Up
+    m_Type: 9
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+    m_Controller: {fileID: 9100000}
   m_AnimatorLayers:
   - serializedVersion: 5
     m_Name: Base Layer
@@ -204,14 +210,14 @@ AnimatorController:
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
   - serializedVersion: 5
-    m_Name: Interact
+    m_Name: Pick Up Item Layer
     m_StateMachine: {fileID: -6793948768196409214}
     m_Mask: {fileID: 31900000, guid: 6044eed40d71537478e8a0c20c8b476b, type: 2}
     m_Motions: []
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: -1
-    m_DefaultWeight: 0
+    m_DefaultWeight: 0.65
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
@@ -317,7 +323,7 @@ AnimatorState:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Interact Push Button
+  m_Name: Pick Up
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
@@ -331,7 +337,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 60dd21b1525b8cf41b2c146cae6993b7, type: 2}
+  m_Motion: {fileID: 7400000, guid: 00a19ebf3b777a645acb4cd2d5331a49, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
