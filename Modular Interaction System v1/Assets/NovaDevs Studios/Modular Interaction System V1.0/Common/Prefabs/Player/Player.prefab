@@ -151,6 +151,37 @@ Transform:
   - {fileID: 3467180625997681119}
   m_Father: {fileID: 7667222831184401801}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1656278031971891911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3626862923922620115}
+  m_Layer: 0
+  m_Name: Item Holder R Hand
+  m_TagString: Untagged
+  m_Icon: {fileID: 7866945982896999795, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3626862923922620115
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1656278031971891911}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0, y: 0.04, z: 0.028}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7746750931171142418}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5138389566041845562
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,6 +572,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3755adfb215b1444c8e91ad6a223320f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractionSystem
+  detectThisLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  contactDistance: 3
+  interactPanel: {fileID: 0}
+  rotationSpeed: 120
+  inspectorHolderTransform: {fileID: 8374705776902380078}
+  playerCamera: {fileID: 8941255262044218090}
+  dataCanvas: {fileID: 0}
+  itemData: {fileID: 11400000, guid: a608a52915bd730489fc6e8062040811, type: 2}
 --- !u!1 &8173942560803037950
 GameObject:
   m_ObjectHideFlags: 0
@@ -760,7 +801,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: b973c2950a9a691469b84f42b4b4cd6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3626862923922620115}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b973c2950a9a691469b84f42b4b4cd6c, type: 3}
       insertIndex: -1
@@ -769,6 +813,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 3688027611168587561}
   m_SourcePrefab: {fileID: 100100000, guid: b973c2950a9a691469b84f42b4b4cd6c, type: 3}
+--- !u!4 &7746750931171142418 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: b973c2950a9a691469b84f42b4b4cd6c, type: 3}
+  m_PrefabInstance: {fileID: 8229290551011841242}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8484475323725345585 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b973c2950a9a691469b84f42b4b4cd6c, type: 3}
@@ -814,7 +863,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
   animator: {fileID: 567114837615020543}
-  movement: {fileID: 0}
+  movement: {fileID: 8736319161506512323}
+  camera: {fileID: 8941255262044218090}
   acc: 0
   dec: 0
   transitionValue: 0

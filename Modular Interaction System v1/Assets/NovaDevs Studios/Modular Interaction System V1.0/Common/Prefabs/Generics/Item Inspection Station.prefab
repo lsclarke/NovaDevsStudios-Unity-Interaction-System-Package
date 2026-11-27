@@ -462,7 +462,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8915869478419904328}
   m_Layer: 0
-  m_Name: Item Inspetion Station
+  m_Name: Item Inspection Station
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
