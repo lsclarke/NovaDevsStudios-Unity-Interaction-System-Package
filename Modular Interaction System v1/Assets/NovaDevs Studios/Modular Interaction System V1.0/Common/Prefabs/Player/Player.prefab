@@ -88,6 +88,37 @@ Transform:
   - {fileID: 811954814014652488}
   m_Father: {fileID: 3467180625997681119}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1096553143366824355
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 242797615022659995}
+  m_Layer: 0
+  m_Name: Sword Holder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &242797615022659995
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1096553143366824355}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.024, y: 0.006, z: -0.406}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3626862923922620115}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1478016790561320108
 GameObject:
   m_ObjectHideFlags: 0
@@ -160,6 +191,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3626862923922620115}
+  - component: {fileID: 8145914790636411966}
   m_Layer: 0
   m_Name: Item Holder R Hand
   m_TagString: Untagged
@@ -175,13 +207,26 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1656278031971891911}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 0.04, z: 0.028}
+  m_LocalRotation: {x: -0.48556218, y: 0.5203644, z: -0.5037557, w: 0.48957184}
+  m_LocalPosition: {x: 0.29891413, y: 0.049031015, z: 0.02865154}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 242797615022659995}
   m_Father: {fileID: 7746750931171142418}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 2.799, y: 90.751, z: -88.8}
+--- !u!114 &8145914790636411966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1656278031971891911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0513197ea64e6e547ae9abaa5d120895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HandInventory
 --- !u!1 &2009838913649144807
 GameObject:
   m_ObjectHideFlags: 0
@@ -192,7 +237,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3324510893103050049}
   - component: {fileID: 3134747393458429433}
-  - component: {fileID: 8752444981086137564}
   - component: {fileID: 5802526055228239176}
   m_Layer: 7
   m_Name: No Post Camera
@@ -267,14 +311,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &8752444981086137564
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2009838913649144807}
-  m_Enabled: 1
 --- !u!114 &5802526055228239176
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -737,7 +773,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4092554698521711472}
   - component: {fileID: 5253125861501238376}
-  - component: {fileID: 7132133299359205326}
   - component: {fileID: 5315273191390887970}
   m_Layer: 6
   m_Name: Post Process Camera
@@ -812,14 +847,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &7132133299359205326
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7057572297589931251}
-  m_Enabled: 1
 --- !u!114 &5315273191390887970
 MonoBehaviour:
   m_ObjectHideFlags: 0
