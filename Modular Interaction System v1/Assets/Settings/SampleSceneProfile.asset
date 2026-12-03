@@ -93,10 +93,10 @@ MonoBehaviour:
   active: 1
   mode:
     m_OverrideState: 1
-    m_Value: 2
+    m_Value: 1
   gaussianStart:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 950
   gaussianEnd:
     m_OverrideState: 1
     m_Value: 1200
@@ -108,13 +108,13 @@ MonoBehaviour:
     m_Value: 0
   focusDistance:
     m_OverrideState: 1
-    m_Value: 5
+    m_Value: 60.2
   aperture:
     m_OverrideState: 1
-    m_Value: 32
+    m_Value: 1
   focalLength:
     m_OverrideState: 1
-    m_Value: 163
+    m_Value: 300
   bladeCount:
     m_OverrideState: 0
     m_Value: 3
