@@ -322,5 +322,6 @@ MonoBehaviour:
   handInventory: {fileID: 0}
   handLocation: {fileID: 0}
   playerCamera: {fileID: 0}
-  originalPosition: {fileID: 0}
   animator: {fileID: 0}
+  originalPosition: {fileID: 0}
+  trailRenderer: {fileID: 6643331291738029536}
