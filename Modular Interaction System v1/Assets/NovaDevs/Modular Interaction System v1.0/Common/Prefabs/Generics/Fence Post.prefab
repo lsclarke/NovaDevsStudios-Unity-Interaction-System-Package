@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5902924132525390710}
   - component: {fileID: 8971086441907198002}
   - component: {fileID: 136231430853459074}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -126,7 +126,7 @@ GameObject:
   - component: {fileID: 9199654808971839779}
   - component: {fileID: 5563792677112648014}
   - component: {fileID: 710329225393023651}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -240,7 +240,7 @@ GameObject:
   - component: {fileID: 1156784247639076486}
   - component: {fileID: 2986765208471937681}
   - component: {fileID: 1427186855704006979}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -351,7 +351,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4147724587322940706}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Fence Post
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -389,7 +389,7 @@ GameObject:
   - component: {fileID: 6291129398774663682}
   - component: {fileID: 3156439526698019779}
   - component: {fileID: 296634692547344949}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
