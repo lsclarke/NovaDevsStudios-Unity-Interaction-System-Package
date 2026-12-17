@@ -3,6 +3,6 @@
 <p dir="auto" align="center">This repository is strictly for the documentation of the Modular Interaction System Package version 0.1.</p>
 
 <div class="Header Image">
-  <a align="center" draggable="false" href="https://www.youtube.com/watch?v=uzDSGSeMU78&t=4s"><img width="800" height="450" alt="Inspection System" src="https://github.com/user-attachments/assets/2efacf1d-fff4-41d6-8e8b-387bfd70588e" />
+  <a align="center" draggable="false" href="https://www.youtube.com/watch?v=uzDSGSeMU78&t=4s"><img align="center" width="800" height="450" alt="Inspection System" src="https://github.com/user-attachments/assets/2efacf1d-fff4-41d6-8e8b-387bfd70588e" />
 </a>
 </div>
