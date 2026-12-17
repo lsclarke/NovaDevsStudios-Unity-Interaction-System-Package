@@ -9,5 +9,4 @@
 
 <h2 align="center" dir="auto"> Overview </h2>
 <h3><b>Introduction</b></h3>
-<p dir="auto">This Solar System Simulator project simulates real-world gravitational physics using Unity's physics. It demonstrates Newton and Kepler’s laws in a 3D simulation. The project was developed in Unity and uses NASA's APOD API (Astronomy Picture of the Day) to display photos taken in real-time each day.
-</p>
+<p dir="auto"><i>Summary: Welcome to the Modular Interaction System Documentation.Here you will find everything you need to know how to use the system for your project!</i></p>
