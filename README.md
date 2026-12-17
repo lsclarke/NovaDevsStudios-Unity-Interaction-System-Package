@@ -9,4 +9,4 @@
 
 <h2 align="center" dir="auto"> Overview </h2>
 <h3><b>Introduction</b></h3>
-<p dir="auto"><i>Summary: Welcome to the Modular Interaction System Documentation.Here you will find everything you need to know how to use the system for your project!</i></p>
+<p dir="auto"><i><u>Summary: Welcome to the Modular Interaction System Documentation. Here you will find everything you need to know how to use the system for your project!</u></i></p>
