@@ -13,4 +13,5 @@
 
 <br>
 
-<h3><b><u>What is the Modular Interaction System?</u></b></h3>
+<h3><b>What is the Modular Interaction System?</b></h3>
+<p dir="auto">The modular interaction system or MIS for short is a first person system designed to allow the user to trigger action events dynamically. Only upon interacting with gameObjects that contain script components derived from the Item parent class. This parent class will implement the IInteractable interface that will allow the system to perform interactions. While doing so, the system will also have a feature that allows the user to examine and inspect items, allowing for a closer look and gaining more insight on item details within Unity.</p>
